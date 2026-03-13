@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>Contato</title>
+    <link href="https://fonts.googleapis.com/css2?family=Delius&family=Edu+SA+Hand:wght@400..700&family=Playpen+Sans:wght@100..800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/contato.css">
+</head>
+<body>
+
+    <nav class="menu">
+        <a href="index.html" class="menu-item">
+            <img src="img/icone_casa.png" alt="Home">
+            <span class="texto">Home</span>
+        </a>
+        <a href="sobre.html" class="menu-item-1">
+            <img src="img/icone_eu.png" alt="sobre">
+            <span class="texto">Sobre mim</span>
+        </a>
+        <a href="projetos.html" class="menu-item-2">
+            <img src="img/icone_projetos.png" alt="projetos">
+            <span class="texto">Projetos</span>
+        </a>
+        <a href="contato.html" class="menu-item-3">
+            <img src="img/icone_contatos.png" alt="contato">
+            <span class="texto">Contato</span>
+        </a>
+    </nav>
+
+    <main class="pagina">
+
+        <div class="cabecalho-secao">
+            <h1 class="titulo-pagina">Contato</h1>
+            <p class="subtitulo-pagina">Fique à vontade para entrar em contato!</p>
+        </div>
+
+        <div class="contato-layout">
+
+            <!-- Cards de contato -->
+            <div class="contato-info">
+
+                <a href="mailto:kassiane.pereirasilva@gmail.com" class="card-contato">
+                    <div class="contato-icone">&#128140;</div>
+                    <div class="contato-detalhe">
+                        <h3>E-mail</h3>
+                        <p>kassiane.pereirasilva@gmail.com</p>
+                    </div>
+                </a>
+
+                <a href="https://linkedin.com/in/KassiSilva" target="_blank" class="card-contato">
+                    <div class="contato-icone">&#128101;</div>
+                    <div class="contato-detalhe">
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/KassiSilva</p>
+                    </div>
+                </a>
+
+                <a href="https://wa.me/5585992627600?text=Olá%20Kassi,%20vi%20seu%20portfólio%20e%20gostaria%20de%20falar%20com%20você!" target="_blank" class="card-contato">
+                    <div class="contato-icone">&#128241;</div>
+                    <div class="contato-detalhe">
+                        <h3>WhatsApp</h3>
+                        <p>+55 (85) 99262-7600</p>
+                    </div>
+                </a>
+
+                <a href="https://github.com/kass-IA" target="_blank" class="card-contato">
+                    <div class="contato-icone">&#128025;</div>
+                    <div class="contato-detalhe">
+                        <h3>GitHub</h3>
+                        <p>github.com/kass-IA</p>
+                    </div>
+                </a>
+
+            </div>
+
+            <!-- Formulário -->
+            <div class="card-form">
+                <h2 class="card-titulo">Envie uma mensagem</h2>
+                <form class="form-contato" action="https://formspree.io/f/SEU_ID_AQUI" method="POST">
+                    <div class="form-grupo">
+                        <label for="nome">Nome</label>
+                        <input type="text" id="nome" name="nome" placeholder="Seu nome" autocomplete="off">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="email">E-mail</label>
+                        <input type="email" id="email" name="email" placeholder="seu@email.com" autocomplete="off">
+                    </div>
+                    <div class="form-grupo">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" name="mensagem" rows="5" placeholder="Escreva sua mensagem..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-enviar">Enviar mensagem &#8594;</button>
+                </form>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer class="rodape">
+    <p class="rodape-deco">✦ &nbsp; ♡ &nbsp; ✦</p>
+    <p>&copy; 2026 Kassi Silva. Todos os direitos reservados.</p>
+</footer>
+
+<script src="js/efeitos.js"></script>
+<script src="js/contato.js"></script>
+</body>
+</html>
